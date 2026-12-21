@@ -22,10 +22,10 @@ This is the **first Alpha release**: some areas are still rough around the edges
 
 Get the latest build from the **[v0.1.0-alpha release page](https://github.com/aleksejsgx/glyphdraft/releases/tag/v0.1.0-alpha)**:
 
-| Option | File | Size | Notes |
+| Option | Direct Download | Size | Notes |
 | :--- | :--- | :---: | :--- |
-| **Windows Installer** (recommended) | `Glyphdraft-0.1.0-alpha-Setup.exe` | ~85.6 MB | Installs per-user without admin rights, with Start Menu shortcut and a clean uninstaller. |
-| **Portable Zip** | `Glyphdraft-Alpha-win64.zip` | ~125.5 MB | Extract anywhere and run `Glyphdraft.exe`. |
+| **Windows Installer** (recommended) | [**Glyphdraft-0.1.0-alpha-Setup.exe**](https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.0-alpha/Glyphdraft-0.1.0-alpha-Setup.exe) | ~85.6 MB | Installs per-user without admin rights, with Start Menu shortcut and a clean uninstaller. |
+| **Portable Zip** | [**Glyphdraft-Alpha-win64.zip**](https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.0-alpha/Glyphdraft-Alpha-win64.zip) | ~125.5 MB | Extract anywhere and run `Glyphdraft.exe`. |
 
 > [!NOTE]
 > **First launch:** Glyphdraft automatically downloads its local vision models (~280 MB) once, from this repository's `models-v1` release.
