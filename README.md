@@ -1,3 +1,110 @@
-# Glyphdraft
+<p align="center">
+  <img src="assets/hero-banner.webp" alt="Glyphdraft" width="100%">
+</p>
 
-Open-source comic translation editor. Source code coming soon.
+<h1 align="center">Glyphdraft (v0.1.0 Alpha)</h1>
+
+<p align="center"><b>Translate comics and manga with your own API keys — no credits, no extra fees, and a workspace built around how you work.</b></p>
+
+<p align="center">
+  <a href="https://github.com/aleksejsgx/glyphdraft/releases/tag/v0.1.0-alpha"><img src="https://img.shields.io/badge/Download-v0.1.0--alpha-2ea44f?style=for-the-badge" alt="Download v0.1.0-alpha"></a>
+  <img src="https://img.shields.io/badge/Windows-64--bit-0078D6?style=for-the-badge" alt="Windows 64-bit">
+  <img src="https://img.shields.io/badge/Free-Alpha-orange?style=for-the-badge" alt="Free Alpha">
+</p>
+
+**Glyphdraft** is a free desktop app for translating and typesetting comics and manga (CBZ, CBR, PDF and image folders). Import your pages, detect speech bubbles, clean them, translate, and place the text — all in one place.
+
+This is the **first Alpha release**: some areas are still rough around the edges, but the core workflow is already up and running.
+
+---
+
+## ⬇️ Download (Windows 64-bit)
+
+Get the latest build from the **[v0.1.0-alpha release page](https://github.com/aleksejsgx/glyphdraft/releases/tag/v0.1.0-alpha)**:
+
+| Option | File | Size | Notes |
+| :--- | :--- | :---: | :--- |
+| **Windows Installer** (recommended) | `Glyphdraft-0.1.0-alpha-Setup.exe` | ~85.6 MB | Installs per-user without admin rights, with Start Menu shortcut and a clean uninstaller. |
+| **Portable Zip** | `Glyphdraft-Alpha-win64.zip` | ~125.5 MB | Extract anywhere and run `Glyphdraft.exe`. |
+
+> [!NOTE]
+> **First launch:** Glyphdraft automatically downloads its local vision models (~280 MB) once, from this repository's `models-v1` release.
+>
+> **Unsigned Alpha:** this early build is not yet code-signed, so Windows SmartScreen may show an *"Unknown publisher"* prompt on first run. Click **More info → Run anyway**. You can verify your download with the SHA-256 checksums below.
+
+```text
+48b8fe6629afc6bc8f30aaebddd329db3515486698be5ab495b540c30e549077  Glyphdraft-0.1.0-alpha-Setup.exe
+c96b55f9a67f774d8a65bd86c56f5df1bc70fdd006977643f2413b3226c242f8  Glyphdraft-Alpha-win64.zip
+```
+
+---
+
+## ✨ What makes Glyphdraft different
+
+### 🧩 Design your own workspace
+No rigid, locked-down layout: every panel can be freely moved, resized and docked. Whether you work on a single laptop screen or a multi-monitor setup, shape the workspace around your workflow.
+
+<p align="center"><img src="assets/ui-workspace.webp" alt="Customizable workspace" width="90%"></p>
+
+### 🔑 Multiple AI models & API keys together — free with no extra fees
+Plug in and combine **API keys from different providers** in the same app. This version is **completely free**: no built-in credits, no tokens, and no extra fees on top of your API usage. You bring your own keys and only pay your chosen AI provider directly.
+
+<p align="center"><img src="assets/ui-api-keys.webp" alt="API keys from multiple providers" width="90%"></p>
+
+### 🎨 Clean, simple interface with skin & language support
+No cluttered menus or buried tools: a clean, easy-to-learn interface with **customizable skins and themes**, available in **40+ languages**.
+
+| Skins & themes | Language selector |
+| :---: | :---: |
+| ![Skins](assets/ui-skins.webp) | ![Language selector](assets/ui-language-selector.webp) |
+
+### 🚀 Active development & regular updates
+v0.1.0 is an early Alpha: expect some rough edges, which are being actively polished. Full font management, new editing tools and many more features are on the way.
+
+---
+
+## 🖼️ Showcase — Before & After
+
+### Manga Demo (Japanese → English)
+
+| Original (JP) | Translated (EN) |
+| :---: | :---: |
+| ![JP Original](assets/demo-manga-01-original.webp) | ![EN Translated](assets/demo-manga-01-translated.webp) |
+
+| Original (JP) | Translated (EN) |
+| :---: | :---: |
+| ![JP Original](assets/demo-manga-02-original.webp) | ![EN Translated](assets/demo-manga-02-translated.webp) |
+
+### Western Comic Demo (English → Italian)
+
+| Original (EN) | Translated (IT) |
+| :---: | :---: |
+| ![EN Original](assets/demo-comic-01-original.webp) | ![IT Translated](assets/demo-comic-01-translated.webp) |
+
+| Original (EN) | Translated (IT) |
+| :---: | :---: |
+| ![EN Original](assets/demo-comic-02-original.webp) | ![IT Translated](assets/demo-comic-02-translated.webp) |
+
+### Bubble Cleaning & Texture Reconstruction
+
+| Automatic cleaning | Automatic cleaning |
+| :---: | :---: |
+| ![Auto cleaning 1](assets/cleaning-auto-01.webp) | ![Auto cleaning 2](assets/cleaning-auto-02.webp) |
+
+| Manual cleaning | Manual cleaning |
+| :---: | :---: |
+| ![Manual cleaning 1](assets/cleaning-manual-01.webp) | ![Manual cleaning 2](assets/cleaning-manual-02.webp) |
+
+| Texture reconstruction | Texture reconstruction |
+| :---: | :---: |
+| ![Texture reconstruction 1](assets/texture-reconstruction-01.webp) | ![Texture reconstruction 2](assets/texture-reconstruction-02.webp) |
+| ![Texture reconstruction 3](assets/texture-reconstruction-03.webp) | ![Texture reconstruction 4](assets/texture-reconstruction-04.webp) |
+
+---
+
+## 📚 Supported Formats & Feedback
+
+- **Input:** CBZ, CBR, PDF, and image files/folders
+- **Platform:** Windows 10/11 (64-bit)
+
+Found a bug or have an idea? Open an issue on **[GitHub Issues](https://github.com/aleksejsgx/glyphdraft/issues)** — early feedback directly shapes where Glyphdraft goes next.
