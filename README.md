@@ -95,10 +95,10 @@ v0.1.0 is an early Alpha: expect some rough edges, which are being actively poli
 | :---: | :---: |
 | ![Manual cleaning 1](assets/cleaning-manual-01.webp) | ![Manual cleaning 2](assets/cleaning-manual-02.webp) |
 
-| Texture reconstruction | Texture reconstruction |
+| Texture reconstruction — Original | Texture reconstruction — Translated |
 | :---: | :---: |
-| ![Texture reconstruction 1](assets/texture-reconstruction-01.webp) | ![Texture reconstruction 2](assets/texture-reconstruction-02.webp) |
-| ![Texture reconstruction 3](assets/texture-reconstruction-03.webp) | ![Texture reconstruction 4](assets/texture-reconstruction-04.webp) |
+| ![Texture reconstruction original](assets/texture-reconstruction-01.webp) | ![Texture reconstruction translated](assets/texture-reconstruction-02.webp) |
+| ![Texture reconstruction zoom original](assets/texture-reconstruction-04.webp) | ![Texture reconstruction zoom translated](assets/texture-reconstruction-03.webp) |
 
 ---
 
