@@ -85,15 +85,17 @@ v0.1.0 is an early Alpha: expect some rough edges, which are being actively poli
 | :---: | :---: |
 | ![EN Original](assets/demo-comic-02-original.webp) | ![IT Translated](assets/demo-comic-02-translated.webp) |
 
-### Bubble Cleaning & Texture Reconstruction
+### Manual Cleaning, Brush Tools & Texture Reconstruction
 
-| Automatic cleaning | Automatic cleaning |
-| :---: | :---: |
-| ![Auto cleaning 1](assets/cleaning-auto-01.webp) | ![Auto cleaning 2](assets/cleaning-auto-02.webp) |
+Fine-tune bubbles and artwork directly on the page with **Brush**, **Restore**, and **Eraser** tools (adjustable size, softness, and opacity).
 
-| Manual cleaning | Manual cleaning |
+<p align="center"><img src="assets/cleaning-auto-01.webp" alt="Manual cleaning with the Brush tool" width="95%"></p>
+
+<p align="center"><img src="assets/cleaning-auto-02.webp" alt="Manual touch-up and restore example" width="95%"></p>
+
+| Touch-up tools | Brush & text settings |
 | :---: | :---: |
-| ![Manual cleaning 1](assets/cleaning-manual-01.webp) | ![Manual cleaning 2](assets/cleaning-manual-02.webp) |
+| ![Touch-up tools](assets/cleaning-manual-01.webp) | ![Brush and text settings](assets/cleaning-manual-02.webp) |
 
 | Texture reconstruction — Original | Texture reconstruction — Translated |
 | :---: | :---: |
