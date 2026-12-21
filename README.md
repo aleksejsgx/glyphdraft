@@ -30,7 +30,9 @@ Get the latest build from the **[v0.1.0-alpha release page](https://github.com/a
 > [!NOTE]
 > **First launch:** Glyphdraft automatically downloads its local vision models (~280 MB) once, from this repository's `models-v1` release.
 >
-> **Unsigned Alpha:** this early build is not yet code-signed, so Windows SmartScreen may show an *"Unknown publisher"* prompt on first run. Click **More info → Run anyway**. You can verify your download with the SHA-256 checksums below.
+> **API keys & OCR:** Supports 7 models across Google Gemini, Anthropic Claude, and OpenAI (with automatic rotation across extra/free keys). OCR currently uses Gemini, so a Gemini API key (free tier works) is required even when translating with Claude or OpenAI.
+>
+> **Unsigned Alpha (freeware):** This early Alpha is distributed as free closed-source binaries on GitHub Releases and is not yet code-signed, so Windows SmartScreen may show an *"Unknown publisher"* prompt on first run. Click **More info → Run anyway**. You can verify your download with the SHA-256 checksums below.
 
 ```text
 48b8fe6629afc6bc8f30aaebddd329db3515486698be5ab495b540c30e549077  Glyphdraft-0.1.0-alpha-Setup.exe
@@ -51,8 +53,8 @@ Plug in and combine **API keys from different providers** in the same app. This 
 
 <p align="center"><img src="assets/ui-api-keys.webp" alt="API keys from multiple providers" width="90%"></p>
 
-### 🎨 Clean, simple interface with skin & language support
-No cluttered menus or buried tools: a clean, easy-to-learn interface with **customizable skins and themes**, available in **40+ languages**.
+### 🎨 Clean interface, customizable skins & 40+ translation languages
+No cluttered menus or buried tools: a clean, easy-to-learn English interface with **customizable skins and themes** (Modern Dark, Windows Classic 98/2000, and importable community skins) and **40+ translation languages** (plus Auto-detect and custom language inputs).
 
 | Skins & themes | Language selector |
 | :---: | :---: |
