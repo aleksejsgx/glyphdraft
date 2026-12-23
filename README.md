@@ -2,30 +2,30 @@
   <img src="assets/hero-banner.webp" alt="Glyphdraft" width="100%">
 </p>
 
-<h1 align="center">Glyphdraft (v0.1.0 Alpha)</h1>
+<h1 align="center">Glyphdraft (v0.1.1 Alpha)</h1>
 
 <p align="center"><b>Translate comics and manga with your own API keys — no credits, no extra fees, and a workspace built around how you work.</b></p>
 
 <p align="center">
-  <a href="https://github.com/aleksejsgx/glyphdraft/releases/tag/v0.1.0-alpha"><img src="https://img.shields.io/badge/Download-v0.1.0--alpha-2ea44f?style=for-the-badge" alt="Download v0.1.0-alpha"></a>
+  <a href="https://github.com/aleksejsgx/glyphdraft/releases/tag/v0.1.1-alpha"><img src="https://img.shields.io/badge/Download-v0.1.1--alpha-2ea44f?style=for-the-badge" alt="Download v0.1.1-alpha"></a>
   <img src="https://img.shields.io/badge/Windows-64--bit-0078D6?style=for-the-badge" alt="Windows 64-bit">
   <img src="https://img.shields.io/badge/Free-Alpha-orange?style=for-the-badge" alt="Free Alpha">
 </p>
 
 **Glyphdraft** is a free desktop app for translating and typesetting comics and manga (CBZ, CBR, PDF and image folders). Import your pages, detect speech bubbles, clean them, translate, and place the text — all in one place.
 
-This is the **first Alpha release**: some areas are still rough around the edges, but the core workflow is already up and running.
+This is an **early Alpha release**: some areas are still rough around the edges, but the core workflow is already up and running.
 
 ---
 
 ## ⬇️ Download (Windows 64-bit)
 
-Get the latest build from the **[v0.1.0-alpha release page](https://github.com/aleksejsgx/glyphdraft/releases/tag/v0.1.0-alpha)**:
+Get the latest build from the **[v0.1.1-alpha release page](https://github.com/aleksejsgx/glyphdraft/releases/tag/v0.1.1-alpha)**:
 
 | Option | Direct Download | Size | Notes |
 | :--- | :--- | :---: | :--- |
-| **Windows Installer** (recommended) | [**Glyphdraft-0.1.0-alpha-Setup.exe**](https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.0-alpha/Glyphdraft-0.1.0-alpha-Setup.exe) | ~85.6 MB | Installs per-user without admin rights, with Start Menu shortcut and a clean uninstaller. |
-| **Portable Zip** | [**Glyphdraft-Alpha-win64.zip**](https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.0-alpha/Glyphdraft-Alpha-win64.zip) | ~125.5 MB | Extract anywhere and run `Glyphdraft.exe`. |
+| **Windows Installer** (recommended) | [**Glyphdraft-0.1.1-alpha-Setup.exe**](https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.1-alpha/Glyphdraft-0.1.1-alpha-Setup.exe) | ~86.0 MB | Installs per-user without admin rights, with Start Menu shortcut and a clean uninstaller. |
+| **Portable Zip** | [**Glyphdraft-0.1.1-alpha-win64.zip**](https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.1-alpha/Glyphdraft-0.1.1-alpha-win64.zip) | ~126.0 MB | Extract anywhere and run `Glyphdraft.exe`. |
 
 > [!NOTE]
 > **First launch:** Glyphdraft automatically downloads its local vision models (~280 MB) once, from this repository's `models-v1` release.
@@ -35,8 +35,8 @@ Get the latest build from the **[v0.1.0-alpha release page](https://github.com/a
 > **Unsigned Alpha (freeware):** This early Alpha is distributed as free closed-source binaries on GitHub Releases and is not yet code-signed, so Windows SmartScreen may show an *"Unknown publisher"* prompt on first run. Click **More info → Run anyway**. You can verify your download with the SHA-256 checksums below.
 
 ```text
-48b8fe6629afc6bc8f30aaebddd329db3515486698be5ab495b540c30e549077  Glyphdraft-0.1.0-alpha-Setup.exe
-c96b55f9a67f774d8a65bd86c56f5df1bc70fdd006977643f2413b3226c242f8  Glyphdraft-Alpha-win64.zip
+c92e8a3f1068ae84218bc95a3006c55c2db21136847cc0b630929299165c8ef1  Glyphdraft-0.1.1-alpha-Setup.exe
+7f86c6ff9608c055860d17e08a534fd0fd3b166e1064b1fa0b1c97a45f4eb715  Glyphdraft-0.1.1-alpha-win64.zip
 ```
 
 ---
@@ -61,7 +61,7 @@ No cluttered menus or buried tools: a clean, easy-to-learn English interface wit
 | ![Skins](assets/ui-skins.webp) | ![Language selector](assets/ui-language-selector.webp) |
 
 ### 🚀 Active development & regular updates
-v0.1.0 is an early Alpha: expect some rough edges, which are being actively polished. Full font management, new editing tools and many more features are on the way.
+Glyphdraft is an early Alpha (now with built-in automatic updates): expect some rough edges, which are being actively polished. Full font management, new editing tools and many more features are on the way.
 
 ---
 

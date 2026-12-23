@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "channels": {
+    "stable": {
+      "version": "0.1.1-alpha",
+      "tag": "v0.1.1-alpha",
+      "build_date": "2026-12-23",
+      "release_url": "https://github.com/aleksejsgx/glyphdraft/releases/tag/v0.1.1-alpha",
+      "critical": false,
+      "notice": "",
+      "changelog_md": "## Glyphdraft v0.1.1-alpha\n- **Automatic Updates (Stable / Canary):** PCSX2-style update check on startup, release notes viewer, mandatory SHA-256 verification, and silent install & relaunch for both Installer and Portable ZIP builds.\n- **Safe Export:** Overwrite protection (`Auto-rename _2/_3`, `Overwrite`, `Cancel`), Quick Export **Images (WebP)**, selected/current-page image export scope, and remembered Export dialog settings.\n- **UI & English Consistency:** Removed remaining Italian UI labels (`Thumbnails`, `Renumber Pages...`, `Stopping…` / `Stop`, `Auto-saved`, `Page render updated.`, `More options...`), fixed singular/plural counters (`1 page` vs `N pages`), fixed Welcome Tour `&` tabs, and aligned About dialog wording.\n- **Startup & Canvas Polish:** Startup dialogs (About / What's New, Welcome Tour, Update Available) now center properly on 16:9 and maximized windows; removed the redundant \"Show illustration\" checkbox from the empty start screen; drawing a box no longer lights up all `#N` badges on the page; streamlined box context menu (`Translate & Clean` + `Single Steps`); replaced placeholder icon with the official Glyphdraft icon and removed the Apache-2.0 wizard page.",
+      "installer": {
+        "filename": "Glyphdraft-0.1.1-alpha-Setup.exe",
+        "url": "https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.1-alpha/Glyphdraft-0.1.1-alpha-Setup.exe",
+        "sha256": "c92e8a3f1068ae84218bc95a3006c55c2db21136847cc0b630929299165c8ef1",
+        "size_bytes": 90175123
+      },
+      "portable": {
+        "filename": "Glyphdraft-0.1.1-alpha-win64.zip",
+        "url": "https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.1-alpha/Glyphdraft-0.1.1-alpha-win64.zip",
+        "sha256": "7f86c6ff9608c055860d17e08a534fd0fd3b166e1064b1fa0b1c97a45f4eb715",
+        "size_bytes": 132068679
+      }
+    },
+    "canary": {
+      "version": "0.1.1-alpha",
+      "tag": "v0.1.1-alpha",
+      "build_date": "2026-12-23",
+      "release_url": "https://github.com/aleksejsgx/glyphdraft/releases/tag/v0.1.1-alpha",
+      "critical": false,
+      "notice": "",
+      "changelog_md": "## Glyphdraft v0.1.1-alpha\n- **Automatic Updates (Stable / Canary):** PCSX2-style update check on startup, release notes viewer, mandatory SHA-256 verification, and silent install & relaunch for both Installer and Portable ZIP builds.\n- **Safe Export:** Overwrite protection (`Auto-rename _2/_3`, `Overwrite`, `Cancel`), Quick Export **Images (WebP)**, selected/current-page image export scope, and remembered Export dialog settings.\n- **UI & English Consistency:** Removed remaining Italian UI labels (`Thumbnails`, `Renumber Pages...`, `Stopping…` / `Stop`, `Auto-saved`, `Page render updated.`, `More options...`), fixed singular/plural counters (`1 page` vs `N pages`), fixed Welcome Tour `&` tabs, and aligned About dialog wording.\n- **Startup & Canvas Polish:** Startup dialogs (About / What's New, Welcome Tour, Update Available) now center properly on 16:9 and maximized windows; removed the redundant \"Show illustration\" checkbox from the empty start screen; drawing a box no longer lights up all `#N` badges on the page; streamlined box context menu (`Translate & Clean` + `Single Steps`); replaced placeholder icon with the official Glyphdraft icon and removed the Apache-2.0 wizard page.",
+      "installer": {
+        "filename": "Glyphdraft-0.1.1-alpha-Setup.exe",
+        "url": "https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.1-alpha/Glyphdraft-0.1.1-alpha-Setup.exe",
+        "sha256": "c92e8a3f1068ae84218bc95a3006c55c2db21136847cc0b630929299165c8ef1",
+        "size_bytes": 90175123
+      },
+      "portable": {
+        "filename": "Glyphdraft-0.1.1-alpha-win64.zip",
+        "url": "https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.1-alpha/Glyphdraft-0.1.1-alpha-win64.zip",
+        "sha256": "7f86c6ff9608c055860d17e08a534fd0fd3b166e1064b1fa0b1c97a45f4eb715",
+        "size_bytes": 132068679
+      }
+    }
+  }
+}
