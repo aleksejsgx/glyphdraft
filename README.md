@@ -22,17 +22,19 @@ This is an **early Alpha release**: some areas are still rough around the edges,
 
 Get the latest build from the **[v0.1.1-alpha release page](https://github.com/aleksejsgx/glyphdraft/releases/tag/v0.1.1-alpha)**:
 
-| Option | Direct Download | Size | Notes |
-| :--- | :--- | :---: | :--- |
-| **Windows Installer** (recommended) | [**Glyphdraft-0.1.1-alpha-Setup.exe**](https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.1-alpha/Glyphdraft-0.1.1-alpha-Setup.exe) | ~86.0 MB | Installs per-user without admin rights, with Start Menu shortcut and a clean uninstaller. |
-| **Portable Zip** | [**Glyphdraft-0.1.1-alpha-win64.zip**](https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.1-alpha/Glyphdraft-0.1.1-alpha-win64.zip) | ~126.0 MB | Extract anywhere and run `Glyphdraft.exe`. |
+| Option | Direct Download | Size | VirusTotal | Notes |
+| :--- | :--- | :---: | :---: | :--- |
+| **Windows Installer** (recommended) | [**Glyphdraft-0.1.1-alpha-Setup.exe**](https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.1-alpha/Glyphdraft-0.1.1-alpha-Setup.exe) | ~86.0 MB | [**0/52 clean**](https://www.virustotal.com/gui/file/c92e8a3f1068ae84218bc95a3006c55c2db21136847cc0b630929299165c8ef1) | Installs per-user without admin rights, with Start Menu shortcut and a clean uninstaller. |
+| **Portable Zip** | [**Glyphdraft-0.1.1-alpha-win64.zip**](https://github.com/aleksejsgx/glyphdraft/releases/download/v0.1.1-alpha/Glyphdraft-0.1.1-alpha-win64.zip) | ~126.0 MB | [**0/61 clean**](https://www.virustotal.com/gui/file/7f86c6ff9608c055860d17e08a534fd0fd3b166e1064b1fa0b1c97a45f4eb715) | Extract anywhere and run `Glyphdraft.exe`. |
 
 > [!NOTE]
 > **First launch:** Glyphdraft automatically downloads its local vision models (~280 MB) once, from this repository's `models-v1` release.
 >
 > **API keys & OCR:** Supports 7 models across Google Gemini, Anthropic Claude, and OpenAI (with automatic rotation across extra/free keys). OCR currently uses Gemini, so a Gemini API key (free tier works) is required even when translating with Claude or OpenAI.
 >
-> **Unsigned Alpha (freeware):** This early Alpha is distributed as free closed-source binaries on GitHub Releases and is not yet code-signed, so Windows SmartScreen may show an *"Unknown publisher"* prompt on first run. Click **More info → Run anyway**. You can verify your download with the SHA-256 checksums below.
+> **Unsigned Alpha (freeware):** This early Alpha is distributed as free closed-source binaries on GitHub Releases and is not yet code-signed, so Windows SmartScreen may show an *"Unknown publisher"* prompt on first run. Click **More info → Run anyway**. You can verify your download with the VirusTotal reports above and the SHA-256 checksums below.
+>
+> **Network & privacy:** Zero telemetry and no custom backend — API keys stay locally on your PC. The app connects only to the official AI endpoints (`generativelanguage.googleapis.com`, `api.anthropic.com`, `api.openai.com`) and GitHub (`github.com`, `api.github.com`, `raw.githubusercontent.com` for the one-time ONNX model download and update checks).
 
 ```text
 c92e8a3f1068ae84218bc95a3006c55c2db21136847cc0b630929299165c8ef1  Glyphdraft-0.1.1-alpha-Setup.exe
